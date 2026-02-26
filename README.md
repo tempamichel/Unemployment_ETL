@@ -73,6 +73,8 @@ Power BI Reporting Layer
 - Add Power BI dashboard
 
 
+![Alt text]C:\Users\tempa\OneDrive\Pictures\Screenshots 1
+
 
 # Author
 
