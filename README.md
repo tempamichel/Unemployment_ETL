@@ -72,8 +72,9 @@ Power BI Reporting Layer
 - Deploy to Azure Data Factory
 - Add Power BI dashboard
 
+## SSIS Package Execution
 
-![Alt text]C:\Users\tempa\OneDrive\Pictures\Screenshots 1
+![Package Execution Success](package_execution_success.png)
 
 
 # Author
